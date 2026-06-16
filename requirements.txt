@@ -1,0 +1,4 @@
+# Python deps installed into the Spark image (driver + executors).
+# pyspark is already provided by the apache/spark base image, so it is NOT pinned here.
+requests==2.32.3
+urllib3==2.2.3
