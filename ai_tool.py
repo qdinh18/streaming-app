@@ -35,17 +35,17 @@ logger = logging.getLogger("ai_tool")
 # Defaults below are the values from the API integration doc. Env vars still
 # override them (set via k8s Secret / ConfigMap) so they don't have to be
 # changed in code per environment.
-DATASET_ID = os.getenv("DATASET_ID", "fcb81f6054ba11f18599d59758e9e20b")
-ES_URL = os.getenv("ES_URL", "https://10.211.145.107:8051/voffice_doc_raw/_search")
-ES_USER = os.getenv("ES_USER", "aihub_prod")
-ES_PASS = os.getenv("ES_PASS", "j1#&VC64Zo")
+DATASET_ID = os.getenv("DATASET_ID", "")
+ES_URL = os.getenv("ES_URL", "")
+ES_USER = os.getenv("ES_USER", "")
+ES_PASS = os.getenv("ES_PASS", "")
 
-LLM_API_URL = os.getenv("LLM_API_URL", "http://10.208.137.53:8992/v1/chat/completions")
-LLM_API_KEY = os.getenv("LLM_API_KEY", "sk-dqwMDlF1pCG_xxPF228_Vw")
-LLM_MODEL = os.getenv("LLM_MODEL", "qwen3-32b")
+LLM_API_URL = os.getenv("LLM_API_URL", "")
+LLM_API_KEY = os.getenv("LLM_API_KEY", "")
+LLM_MODEL = os.getenv("LLM_MODEL", "")
 
-RAG_API_URL = os.getenv("RAG_API_URL", "http://10.208.137.54:8999/api/v1")
-RAG_API_KEY = os.getenv("RAG_API_KEY", "ragflow-2KB-U6NBJYU62kIUtOhRv-kAL-LbhPmXaPbZfPPEaEw")
+RAG_API_URL = os.getenv("RAG_API_URL", "")
+RAG_API_KEY = os.getenv("RAG_API_KEY", ")
 
 LLM_TIMEOUT = int(os.getenv("LLM_TIMEOUT", "60"))
 LLM_MAX_RETRIES = int(os.getenv("LLM_MAX_RETRIES", "3"))
